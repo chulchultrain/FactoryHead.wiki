@@ -5,7 +5,7 @@ Welcome to the FactoryHead wiki!
 2. Who is the intended audience for FactoryHead?
 3. What is the goal of FactoryHead?
 
-#What is the FactoryHead project?
+#[What is the FactoryHead project?](https://github.com/chulchultrain/FactoryHead/wiki#what-is-the-factoryhead-project)
 In Battle Factory of the Pokemon Platinum(and Heart Gold/Soul Silver) game, it may be difficult to form your team given that little to nothing is known about your opponent's set. However, there are a finite number of Pokemon Entries that the game uses in Battle Factory. Given the little information that you may know about your opponent's Pokemon, FactoryHead will take that and retrieve the full data on the possible Pokemon that your opponent may have. 
 
 #Who is the intended audience for FactoryHead?
