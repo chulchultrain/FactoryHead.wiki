@@ -11,9 +11,7 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 ##Input Information
 
 * Species
-
 * Type
-
 * Moves
 
 
@@ -21,16 +19,13 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 ##Output Information
 
 * Species
-
 * Type(s)
-
 * MoveSet
-
 * Nature
-
 * Item
-
 * EVs
+
+
 
 #Web Page
 1. The web page will have text boxes in which you supply the information that you know.
