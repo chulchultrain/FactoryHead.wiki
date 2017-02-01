@@ -18,7 +18,7 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 
 
 
-## Output Information
+##Output Information
 
 * Species
 
@@ -31,6 +31,7 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 * Item
 
 * EVs
+
 #Web Page
 1. The web page will have text boxes in which you supply the information that you know.
 
