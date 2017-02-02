@@ -42,4 +42,5 @@ with the criteria.
 
 
 #Command Line
-//TODO:
+1. Create a textfile with the criteria that you know about the Factory Entry.
+
