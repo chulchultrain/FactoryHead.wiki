@@ -16,4 +16,5 @@ Currently hosted on Github Pages. [FactoryHead](https://chulchultrain.github.io/
 
 ##Command Line
 1. Download/Clone the repo.
-2. //TODO:
+2. Go to directory and run the command make EntryFilterTester
+
