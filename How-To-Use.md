@@ -3,12 +3,12 @@ Web Page
 
 Command Line
 
-#Model
+# Model
 You input information about the Factory Entry, and FactoryHead gives you a list of candidates that are consistent with the information that you supplied. Each candidate comes with more complete information.
 
 
 
-##Input Information
+## Input Information
 
 * Species
 * Type
@@ -16,7 +16,7 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 
 
 
-##Output Information
+## Output Information
 
 * Species
 * Type(s)
@@ -27,7 +27,7 @@ You input information about the Factory Entry, and FactoryHead gives you a list 
 
 
 
-#Web Page
+# Web Page
 1. The web page will have text boxes in which you supply the information that you know.
 
 2. Then, you click submit. Given the criteria you submitted, the app will have a number of entries that are consistent
@@ -41,6 +41,6 @@ with the criteria.
 
 
 
-#Command Line
+# Command Line
 1. Create a textfile with the criteria that you know about the Factory Entry.
 
